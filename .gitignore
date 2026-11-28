@@ -13,6 +13,7 @@ build/
 .agents/
 .claude/skills/apple-design
 .claude/settings.local.json
+skills-lock.json
 
 # OS clutter
 .DS_Store
