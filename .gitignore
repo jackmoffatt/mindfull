@@ -9,9 +9,8 @@ node_modules/
 dist/
 build/
 
-# Local-only agent files (installed per machine)
+# Local-only tool files
 .agents/
-.claude/skills/apple-design
 .claude/settings.local.json
 skills-lock.json
 
